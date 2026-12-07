@@ -9,7 +9,7 @@ manifest:
   projects:
     - name: zephyr
       remote: coredevices
-      revision: pblboot
+      revision: 681279055141514c8194439ff7f570dfecba9160
       import:
         name-allowlist:
           - cmsis_6
